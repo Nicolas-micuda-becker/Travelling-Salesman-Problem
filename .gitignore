@@ -1,0 +1,23 @@
+# Fichiers exécutables
+tsp_solver
+
+# Fichiers objets
+*.o
+
+# Fichiers temporaires TSP générés
+tsp_temp_*.txt
+
+# Fichiers de débogage
+*.dSYM/
+vgcore.*
+
+# Fichiers d'éditeur
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers système
+.DS_Store
+Thumbs.db
